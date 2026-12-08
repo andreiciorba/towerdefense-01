@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEON GRID // Cyber Tower Defense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="hud">
+      <div class="logo">NEON<span>GRID</span></div>
+      <div class="stat"><label>SECTOR</label><b id="hudLevel">--</b></div>
+      <div class="stat"><label>WAVE</label><b id="hudWave">--</b></div>
+      <div class="stat lives"><label>CORE INTEGRITY</label><b id="hudLives">--</b></div>
+      <div class="stat points"><label>POINTS</label><b id="hudPoints">--</b></div>
+      <div class="stat"><label>SCORE</label><b id="hudScore">--</b></div>
+    </header>
+
+    <main>
+      <div id="stage">
+        <canvas id="game"></canvas>
+        <div id="overlay" class="overlay"></div>
+      </div>
+
+      <aside id="panel">
+        <h3>// BUILD</h3>
+        <div id="towerList"></div>
+
+        <h3>// SELECTED</h3>
+        <div id="selInfo"><p class="muted">Select a tower on the grid to view stats and upgrades.</p></div>
+
+        <h3>// CONTROL</h3>
+        <button id="btnWave" class="big">LAUNCH WAVE [SPACE]</button>
+        <div class="row">
+          <button id="btnSpeed">SPEED x1</button>
+          <button id="btnPause">PAUSE</button>
+        </div>
+        <button id="btnMenu">ABORT TO MENU</button>
+
+        <div class="keys">
+          <div><kbd>1</kbd>-<kbd>4</kbd> select tower</div>
+          <div><kbd>U</kbd> upgrade &nbsp; <kbd>S</kbd> sell</div>
+          <div><kbd>SPACE</kbd> next wave &nbsp; <kbd>P</kbd> pause</div>
+          <div><kbd>F</kbd> speed &nbsp; <kbd>ESC</kbd> cancel</div>
+          <div><kbd>SHIFT</kbd>+click: build multiple</div>
+        </div>
+      </aside>
+    </main>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
